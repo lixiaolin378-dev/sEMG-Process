@@ -1,0 +1,4 @@
+interface:
+  display_name: "sEMG Processing"
+  short_description: "sEMG QC, preprocessing, normalization, features."
+  default_prompt: "Use $semg-processing to process batch surface EMG files with QC, envelopes, normalization, and feature outputs."
